@@ -18,7 +18,7 @@
 
 支持显式技能语法的宿主直接使用对应语法调用 hand-off；其他宿主或语法不可用时，用自然语言明确点名 hand-off 技能。Skill 会根据证据判断应执行交接、完成收尾还是续接；不把计划写成已完成，也不补造缺失信息。
 
-默认交接文件位置为当前项目的 `progress/HANDOFF.md`。明确结束指令触发时，项目 `progress/memory.md`、`wiki.md`、`learnings.md` 和进度 checkpoint 在有内容时按类别自动保存；跨项目的全局记忆、经验或工作流只在用户逐项确认后写入。
+默认交接文件位置为当前项目的 `progress/HANDOFF.md`。调用时可用自然语言追加下一阶段目标、接手对象和重点，例如“hand-off：下一会话处理权限验收，交给 Trae，重点检查 Word 排版”；未指定时沿用现有流程。明确结束指令触发时，项目 `progress/memory.md`、`wiki.md`、`learnings.md` 和进度 checkpoint 在有内容时按类别自动保存；跨项目的全局记忆、经验或工作流只在用户逐项确认后写入。
 
 ### 交接模板包含
 
@@ -47,7 +47,7 @@ Ordinary short tasks do not trigger it by default. An explicit instruction to en
 
 Hosts that support explicit skill syntax can invoke hand-off directly with their native syntax; on other hosts or when no explicit syntax is available, ask in natural language to use the hand-off skill. Based on available evidence, the skill chooses handoff, completion wrap-up, or continuation. It does not present plans as completed work or invent missing information.
 
-The default handoff file is `progress/HANDOFF.md` in the current project. On an explicit end instruction, project `progress/memory.md`, `wiki.md`, `learnings.md`, and a progress checkpoint are saved by category when there is relevant content. Cross-project global memory, lessons, or workflows are written only after the user approves each candidate.
+The default handoff file is `progress/HANDOFF.md` in the current project. Invocations may include the next-stage goal, recipient, and focus in natural language, for example “hand-off: the next session handles permission acceptance; assign it to Trae and focus on Word layout.” If omitted, the existing workflow continues. On an explicit end instruction, project `progress/memory.md`, `wiki.md`, `learnings.md`, and a progress checkpoint are saved by category when there is relevant content. Cross-project global memory, lessons, or workflows are written only after the user approves each candidate.
 
 ### The handoff template covers
 
