@@ -62,8 +62,8 @@ The session name should describe the overall thread across stages. Change the to
 
 ### 新会话启动包
 
-交接时会在 `HANDOFF.md` 末尾提供推荐工作区、推荐项目、简要原因和可直接粘贴到新会话的续接提示词。
+当用户明确交给新会话或要求生成启动包时，会在 `HANDOFF.md` 末尾提供推荐工作区、推荐项目、简要原因和可直接粘贴到新会话的续接提示词。
 
 ### New-session bootstrap
 
-On handoff, the end of `HANDOFF.md` includes the recommended workspace, project, reason, and a copy-paste prompt for the next session.
+When the user explicitly hands off to a new session or requests a bootstrap prompt, the end of `HANDOFF.md` includes the recommended workspace, project, reason, and a copy-paste prompt for the next session.
